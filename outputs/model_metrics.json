@@ -1,0 +1,51 @@
+{
+    "final_model": "Tuned Logistic Regression",
+    "accuracy": 0.8913043478260869,
+    "precision": 0.8942307692307693,
+    "recall": 0.9117647058823529,
+    "f1_score": 0.9029126213592233,
+    "roc_auc": 0.9346006695361071,
+    "best_parameters": {
+        "model__C": 0.1
+    },
+    "best_cv_accuracy": 0.8515049855558662,
+    "confusion_matrix": [
+        [
+            71,
+            11
+        ],
+        [
+            9,
+            93
+        ]
+    ],
+    "classification_report": {
+        "No Disease": {
+            "precision": 0.8875,
+            "recall": 0.8658536585365854,
+            "f1-score": 0.8765432098765432,
+            "support": 82.0
+        },
+        "Heart Disease": {
+            "precision": 0.8942307692307693,
+            "recall": 0.9117647058823529,
+            "f1-score": 0.9029126213592233,
+            "support": 102.0
+        },
+        "accuracy": 0.8913043478260869,
+        "macro avg": {
+            "precision": 0.8908653846153847,
+            "recall": 0.8888091822094691,
+            "f1-score": 0.8897279156178832,
+            "support": 184.0
+        },
+        "weighted avg": {
+            "precision": 0.8912311872909698,
+            "recall": 0.8913043478260869,
+            "f1-score": 0.8911610358071593,
+            "support": 184.0
+        }
+    },
+    "test_rows": 184,
+    "training_rows": 734
+}
